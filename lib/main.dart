@@ -1,6 +1,7 @@
 import 'dart:ffi';
 
 import 'package:flutter/material.dart';
+import 'package:untitled/BottomNavegationBar/HomePage.dart';
 import 'package:untitled/text_filed.dart';
 
 void main() {
@@ -18,7 +19,7 @@ class MyApp extends StatelessWidget {
 
       debugShowCheckedModeBanner: false,
 
-        home:Textfild()
+        home:HomePage()
     );
   }
 }
